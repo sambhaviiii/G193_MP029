@@ -50,6 +50,7 @@ monitoring:
     picker_exp_months: 0.0299
     shelf_height_m: 3.5330
     shift_hour: 0.2764
+    pick_seconds: 1.9516
     order_weight_kg: 0.0158
 
   most_drifted_feature: "shelf_height_m"
